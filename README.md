@@ -7,7 +7,7 @@ Smart Firewall Controller is a cybersecurity tool designed to automatically mana
 - **Automated Blocking**: Automatically blocks IPs exceeding a configured number of failed login attempts.
 - **Brute-force Detection**: Monitors `/var/log/auth.log` for repeated authentication failures.
 - **Whitelist Support**: Prevents blocking of trusted IP addresses.
-- **Configurable Rules**: easy customization of `max_attempts`, `time_window`, and `whitelist_ips` via JSON config.
+- **Configurable Rules**: Easy customization of `max_attempts`, `time_window`, and `whitelist_ips` via JSON config.
 - **Manual Control**: CLI arguments to manually block/unblock IPs or list current rules.
 - **Logging**: Detailed activity logs stored in `logs/firewall.log`.
 
@@ -40,7 +40,7 @@ Firewall Rule Manager/
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository_url>
+   git clone https://github.com/Dhivanujan/Firewall-Rule-Manager.git
    cd "Firewall Rule Manager"
    ```
 
